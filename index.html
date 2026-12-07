@@ -2188,24 +2188,26 @@ main #habilidades { background: radial-gradient(ellipse at 95% 5%, #e3e8de 0, tr
   </div>
 </details></div><p class="resource-note">Actividad educativa original, sin puntuación diagnóstica. Las marcas solo duran mientras la página está abierta.</p></details></article><article class="resource library-card" id="recurso-estudio" tabindex="-1"><div aria-hidden="true" class="cultivo-mark"><svg aria-hidden="true" class="cultivo-illustration" viewbox="0 0 100 96"><g transform="translate(49 77) rotate(0)"><path d="M0 0 Q-4 -13.0 0 -26" fill="none" stroke="#75805e" stroke-linecap="round" stroke-width="1.8"></path><use href="#hoja-botanica" transform="translate(0 -10.9) rotate(-157) scale(.18)"></use><use href="#hoja-botanica" transform="translate(0 -17.2) rotate(-23) scale(.19)"></use><path d="M0 -26 C-11 -34 -6 -44 0 -47 C7 -41 10 -31 0 -26Z" fill="#cba4aa" stroke="#8f7963" stroke-width=".8"></path><path d="M0 -26 Q-2 -35 0 -44" fill="none" opacity=".8" stroke="#fff8eb" stroke-width=".8"></path><path d="M-1 0q-5 7-9 9m10-9q2 7 7 10m-7-10v10" fill="none" stroke="#a88d66" stroke-linecap="round" stroke-width=".8"></path></g><path d="M15 88Q50 84 85 88" fill="none" opacity=".42" stroke="#b28b58" stroke-width=".9"></path></svg><span>Cultivar</span></div><span class="resource-type">Aprendizaje · Hábitos saludables</span><h3>De liana en liana</h3><p>Cultiva hábitos saludables para tu vida y tu aprendizaje.</p><details name="radice-juegos"><summary>Jugar y conectar hábitos</summary><div class="new-game"><svg viewBox="0 0 320 145" aria-label="Un personaje recorre un sendero de lianas" role="img"><rect width="320" height="145" rx="12" fill="#e5e9d9"/><path d="M0 130Q80 75 160 125T320 103V145H0Z" fill="#bdcba6"/><path d="M0 17Q55 71 110 17T220 17T330 17" stroke="#6e835d" stroke-width="5" fill="none"/><g fill="#84976a"><ellipse cx="30" cy="33" rx="12" ry="6" transform="rotate(-25 30 33)"/><ellipse cx="75" cy="42" rx="12" ry="6" transform="rotate(-25 75 42)"/><ellipse cx="124" cy="24" rx="12" ry="6" transform="rotate(-25 124 24)"/><ellipse cx="184" cy="39" rx="12" ry="6" transform="rotate(-25 184 39)"/><ellipse cx="240" cy="29" rx="12" ry="6" transform="rotate(-25 240 29)"/><ellipse cx="288" cy="40" rx="12" ry="6" transform="rotate(-25 288 40)"/></g><path id="habit-vine" d="M42 34Q51 76 42 101" fill="none" stroke="#6d8056" stroke-width="4"/><g id="habit-person" transform="translate(42 87)"><circle cy="-13" r="10" fill="#d9ae87"/><path d="M-8 -1H8L13 20H-13Z" fill="#b28b58"/><path d="M-7 19L-12 34M7 19L12 34M8 2L0 -27" stroke="#594a3e" stroke-width="5" stroke-linecap="round"/></g></svg><p class="game-eyebrow" id="habit-progress">Liana 1 de 4</p><h4 id="habit-question">¿Qué te ayuda a empezar a estudiar?</h4><div id="habit-options" class="game-options"></div><p id="habit-feedback" aria-live="polite"></p><div class="game-actions"><button type="button" id="habit-next" disabled>Avanzar →</button><button type="button" id="habit-reset">Reiniciar</button></div><p class="resource-note">El personaje es una metáfora. Si una opción no funciona, vuelve a intentar sin penalización.</p></div></details></article>
 </div>
-<form id="radice-library-poll" class="library-poll" aria-describedby="biblioteca-voto-ayuda" action="#" method="post">
+<form id="radice-library-poll" class="library-poll" aria-describedby="biblioteca-voto-ayuda biblioteca-voto-estado" action="https://api.web3forms.com/submit" method="post">
   
-  <input disabled type="hidden" name="subject" value="Encuesta de la Biblioteca de recursos · RadiceMind">
-  <input disabled type="checkbox" name="botcheck" autocomplete="off" tabindex="-1" aria-hidden="true" hidden>
+  <input name="access_key" type="hidden" value="3d676a60-9839-4f49-832e-cd74ff6da56a"/>
+  <input type="hidden" name="subject" value="Encuesta de la Biblioteca de recursos · RadiceMind">
+  <input type="checkbox" name="botcheck" autocomplete="off" tabindex="-1" aria-hidden="true" hidden>
   <fieldset>
     <legend>¿Qué juego te gustó más?</legend>
     <div class="library-poll-options">
-      <label><input disabled class="sr-only" type="radio" name="Juego" value="Intereses y valores" required><span>Intereses y valores</span></label>
-      <label><input disabled class="sr-only" type="radio" name="Juego" value="Bingo de psicología"><span>Bingo de psicología</span></label>
-      <label><input disabled class="sr-only" type="radio" name="Juego" value="Crucigrama de talentos"><span>Crucigrama de talentos</span></label>
-      <label><input disabled class="sr-only" type="radio" name="Juego" value="De liana en liana"><span>De liana en liana</span></label>
+      <label><input class="sr-only" type="radio" name="Juego" value="Intereses y valores" required><span>Intereses y valores</span></label>
+      <label><input class="sr-only" type="radio" name="Juego" value="Bingo de psicología"><span>Bingo de psicología</span></label>
+      <label><input class="sr-only" type="radio" name="Juego" value="Crucigrama de talentos"><span>Crucigrama de talentos</span></label>
+      <label><input class="sr-only" type="radio" name="Juego" value="De liana en liana"><span>De liana en liana</span></label>
       <svg class="library-poll-sprout" viewBox="0 0 76 62" aria-hidden="true" hidden><use href="#etapa-brote"></use></svg>
     </div>
   </fieldset>
   <label for="biblioteca-sugerencia">¿Qué te gustaría ver aquí? <span>(opcional)</span></label>
-  <textarea disabled id="biblioteca-sugerencia" name="Sugerencia" rows="2" maxlength="400"></textarea>
-  <button class="button" type="submit" disabled aria-disabled="true">Enviar mi voto</button>
-  <p class="resource-note" id="biblioteca-voto-ayuda">Este formulario estará disponible cuando se habilite el canal de envío.</p>
+  <textarea id="biblioteca-sugerencia" name="Sugerencia" rows="2" maxlength="400"></textarea>
+  <button class="button" type="submit">Enviar mi voto</button>
+  <p class="resource-note" id="biblioteca-voto-ayuda">Tu voto y tu sugerencia se envían a través de Web3Forms.</p>
+  <p id="biblioteca-voto-estado" class="resource-note" role="status"></p>
 </form></div>
 </div></section>
 <section class="section future-section" aria-labelledby="titulo-cultivos" data-portfolio-view="proyeccion"><div class="wrap"><div class="future-area" id="proyeccion" tabindex="-1"><div class="future-overview"><div class="future-heading"><div class="chapter botanical-chapter flower-chapter"><button aria-label="Resaltar los cultivos a futuro" aria-pressed="false" class="flower-toggle" type="button"><svg aria-hidden="true" class="chapter-emblem" viewbox="0 0 100 96"><g transform="translate(24 75) rotate(-12)"><path d="M0 0 Q-4 -12.0 0 -24" fill="none" stroke="#75805e" stroke-linecap="round" stroke-width="1.8"></path><use href="#hoja-botanica" transform="translate(0 -10.8) rotate(-148) scale(.21)"></use><path d="M0 -24 C-11 -32 -6 -42 0 -45 C7 -39 10 -29 0 -24Z" fill="#caa5a1" stroke="#8f7963" stroke-width=".8"></path><path d="M0 -24 Q-2 -33 0 -42" fill="none" opacity=".8" stroke="#fff8eb" stroke-width=".8"></path><path d="M-1 0q-5 7-9 9m10-9q2 7 7 10m-7-10v10" fill="none" stroke="#a88d66" stroke-linecap="round" stroke-width=".8"></path></g><g transform="translate(50 79) rotate(0)"><path d="M0 0 Q-4 -17.5 0 -35" fill="none" stroke="#75805e" stroke-linecap="round" stroke-width="1.8"></path><use href="#hoja-botanica" transform="translate(0 -14.7) rotate(-157) scale(.18)"></use><use href="#hoja-botanica" transform="translate(0 -23.1) rotate(-23) scale(.19)"></use><path d="M0 -35 C-11 -43 -6 -53 0 -56 C7 -50 10 -40 0 -35Z" fill="#d6b378" stroke="#8f7963" stroke-width=".8"></path><path d="M0 -35 Q-2 -44 0 -53" fill="none" opacity=".8" stroke="#fff8eb" stroke-width=".8"></path><path d="M-1 0q-5 7-9 9m10-9q2 7 7 10m-7-10v10" fill="none" stroke="#a88d66" stroke-linecap="round" stroke-width=".8"></path></g><g transform="translate(75 73) rotate(14)"><path d="M0 0 Q-4 -11.0 0 -22" fill="none" stroke="#75805e" stroke-linecap="round" stroke-width="1.8"></path><use href="#hoja-botanica" transform="translate(0 -8.8) rotate(-28) scale(.19)"></use><path d="M0 -22 C-11 -30 -6 -40 0 -43 C7 -37 10 -27 0 -22Z" fill="#a8b18d" stroke="#8f7963" stroke-width=".8"></path><path d="M0 -22 Q-2 -31 0 -40" fill="none" opacity=".8" stroke="#fff8eb" stroke-width=".8"></path><path d="M-1 0q-5 7-9 9m10-9q2 7 7 10m-7-10v10" fill="none" stroke="#a88d66" stroke-linecap="round" stroke-width=".8"></path></g><use href="#etapa-semilla" transform="translate(1 52) scale(.38)"></use><use href="#etapa-semilla" transform="translate(69 58) scale(.32)"></use></svg><span>Cultivos a futuro</span></button></div><h2 id="titulo-cultivos">Plantando las semillas</h2><p class="future-intro">Cada propuesta parte de escuchar al grupo y se traduce en actividades prácticas que responden a sus necesidades de aprendizaje, bienestar y desarrollo.</p>
@@ -2692,6 +2694,20 @@ let timer=null,end=0;const pause=[['Respira','Respira de forma natural, sin forz
 
   connectForm('radice-contact-form', 'contacto-estado', 'Enviando mensaje…', 'Mensaje enviado. Gracias por escribirme.');
   connectForm('radice-satisfaction-form', 'satisfaccion-estado', 'Enviando valoración…', 'Valoración enviada. Gracias por responder.');
+  connectForm('radice-library-poll', 'biblioteca-voto-estado', 'Enviando voto…', 'Voto enviado. Gracias por responder.');
+
+  const poll = document.getElementById('radice-library-poll');
+  const choices = poll.querySelector('.library-poll-options');
+  const sprout = choices.querySelector('.library-poll-sprout');
+  function updateSprout() {
+    const chosen = choices.querySelector('input:checked')?.closest('label');
+    sprout.toggleAttribute("hidden", !chosen);
+    if (chosen) sprout.style.top = (chosen.offsetTop + chosen.offsetHeight / 2) + 'px';
+  }
+  poll.addEventListener('change', updateSprout);
+  poll.addEventListener('reset', () => requestAnimationFrame(updateSprout));
+  window.addEventListener('resize', updateSprout);
+  updateSprout();
 })();
 </script>
 </body>
