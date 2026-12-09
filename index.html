@@ -2120,8 +2120,18 @@ main #habilidades { background: radial-gradient(ellipse at 95% 5%, #e3e8de 0, tr
     <h4 class="blog-feature-example"><em>Intensamente</em></h4>
     <p>Riley les cuenta a sus padres que extraña su hogar. Ellos la escuchan, le dicen que también lo extrañan y la abrazan.</p>
     <div class="blog-video">
-      <iframe src="https://www.youtube-nocookie.com/embed/y2CJ46XkwxA" title="Intensamente · Riley vuelve a casa y habla con sus padres" width="448" height="252" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
-      <a href="https://www.youtube.com/watch?v=y2CJ46XkwxA" target="_blank" rel="noopener noreferrer">Ver la escena en YouTube ↗</a>
+      <p id="cine-video-aviso" class="resource-note">Abre la escena en YouTube desde esta vista.</p>
+      <template id="cine-video-reproductor"><iframe src="https://www.youtube-nocookie.com/embed/oSLGTjBtgPk" title="Video de Cinema introspectivo" width="448" height="252" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+      <script>
+      (() => {
+        const template = document.getElementById('cine-video-reproductor');
+        if (location.protocol === 'https:' || location.protocol === 'http:') {
+          template.before(template.content.cloneNode(true));
+          document.getElementById('cine-video-aviso').hidden = true;
+        }
+      })();
+      </script>
+      <a href="https://www.youtube.com/watch?v=oSLGTjBtgPk" target="_blank" rel="noopener noreferrer">Ver la escena en YouTube ↗</a>
     </div>
     <p class="blog-film-reflection"><strong>Para reflexionar.</strong> Durante un cambio, ¿qué te ayudaría a decir lo que sientes y pedir apoyo?</p>
   </section>
@@ -2144,15 +2154,17 @@ main #habilidades { background: radial-gradient(ellipse at 95% 5%, #e3e8de 0, tr
 </aside>
 </div>
 <div class="blog-invitation blog-comments" id="blog-comentarios">
-  <form id="radice-blog-comment" action="#" method="post" aria-describedby="blog-comentario-privacidad">
+  <form id="radice-blog-comment" action="https://api.web3forms.com/submit" method="post" aria-describedby="blog-comentario-privacidad blog-comentario-estado">
     
-    <input disabled type="hidden" name="subject" value="Comentario del blog · RadiceMind">
-    <input disabled type="checkbox" name="botcheck" autocomplete="off" tabindex="-1" aria-hidden="true" hidden>
+    <input name="access_key" type="hidden" value="3d676a60-9839-4f49-832e-cd74ff6da56a"/>
+    <input type="hidden" name="subject" value="Comentario del blog · RadiceMind">
+    <input type="checkbox" name="botcheck" autocomplete="off" tabindex="-1" aria-hidden="true" hidden>
     <label for="blog-comentario">¿Qué te gustaría aprender o ver analizado aquí?</label>
     <p class="blog-comment-help" id="blog-comentario-ayuda">Déjame una pregunta o sugiere un tema.</p>
-    <textarea disabled aria-describedby="blog-comentario-ayuda" id="blog-comentario" name="message" rows="3" maxlength="600" required></textarea>
-    <button class="button" type="submit" disabled aria-disabled="true">Enviar sugerencia</button>
-    <p class="resource-note" id="blog-comentario-privacidad">Este formulario estará disponible cuando se habilite el canal de envío.</p>
+    <textarea aria-describedby="blog-comentario-ayuda" id="blog-comentario" name="message" rows="3" maxlength="600" required></textarea>
+    <button class="button" type="submit">Enviar sugerencia</button>
+    <p class="resource-note" id="blog-comentario-privacidad">Tu sugerencia se envía a través de Web3Forms.</p>
+    <p class="resource-note" id="blog-comentario-estado" role="status"></p>
   </form>
 </div>
 </div></section>
@@ -2695,6 +2707,7 @@ let timer=null,end=0;const pause=[['Respira','Respira de forma natural, sin forz
   connectForm('radice-contact-form', 'contacto-estado', 'Enviando mensaje…', 'Mensaje enviado. Gracias por escribirme.');
   connectForm('radice-satisfaction-form', 'satisfaccion-estado', 'Enviando valoración…', 'Valoración enviada. Gracias por responder.');
   connectForm('radice-library-poll', 'biblioteca-voto-estado', 'Enviando voto…', 'Voto enviado. Gracias por responder.');
+  connectForm('radice-blog-comment', 'blog-comentario-estado', 'Enviando sugerencia…', 'Sugerencia enviada. Gracias por compartirla.');
 
   const poll = document.getElementById('radice-library-poll');
   const choices = poll.querySelector('.library-poll-options');
